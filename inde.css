@@ -1,0 +1,54 @@
+/* Tag de comentário */
+/* Podemos selecionar uma tag pelo nome, pelo id (identificador uivo ou pea classe) */
+body{
+    background-color: rgb(156, 79, 79);
+    /* Insire uma image no fundo do site */
+    background-image: url(https://logodownload.org/wp-content/uploads/2019/08/senai-logo-1.png);
+    /* Faz com que a imagem não repita */
+    background-repeat: no-repeat;
+    /* Faz com que a imagem cubra todo o espaço do site */
+    background-size: cover;
+}
+p{
+    color: rgb(227, 223, 17);
+}
+/* Sempre que chamamos uma tag pelo id, adicionamos  sinal de "#" no ínicio  */
+#paragrafo{
+    color:rgb(239, 144, 11)
+}
+/* Adiciona um subihado ao texto */
+.título{
+    /* adiciona um sublinhado ao texto  */
+    text-decoration: underline;
+    /* altera o tamanho da fonte */
+    font-size: 1.6rem;
+    /* Selecionar a família da fonte */
+    font-family: Arial, Helvetica, sans-serif;
+    /* Altera  nível de negrito da fonte */
+    font-weight: 400;
+}
+
+img{
+    /* Altera o tamanho da imagem */
+    height: 400px ;
+    /* Altera a largura da imagem */
+    width: 100% ;
+}
+ul{
+    /* altera o estilo da lista */
+    list-style: none;
+    display: flex;
+    li{
+    padding: 10px;
+    background-color: darkorange;
+    /* cria um esaçament entre itens */
+    gap: 140px;
+
+    
+        a{
+            /* altera a cor a fote */
+        color:black;
+            text-decoration: none;
+        }
+    }
+}
